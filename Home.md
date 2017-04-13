@@ -4,8 +4,10 @@ To switch branches
 `git checkout <branch-name>` example: `git checkout github`, `git checkout medium`
 
 To save changes to git (must be done before switching branches)
-`git add .`
-`git commit -am '<message>'`
+```
+git add .
+git commit -am '<message>'
+```
 
 To push most recent changes into the github website
 `git push origin <branch-name>`
